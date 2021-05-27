@@ -1,0 +1,6 @@
+* [**Home**](https://github.com/hdc-arizona/compiler-vis/wiki)
+  * [**CFGConf**](https://github.com/hdc-arizona/compiler-vis/wiki/CFGConf) 
+    * [**Getting Started**](https://github.com/hdc-arizona/compiler-vis/wiki/Getting-Started) 
+    * [**Quickstart Guide**](https://github.com/hdc-arizona/compiler-vis/wiki/Quickstart-Guide)
+    * [**More Examples**](https://github.com/hdc-arizona/compiler-vis/wiki/More-Examples)
+    * [**Reference Guide**](https://github.com/hdc-arizona/compiler-vis/wiki/Reference-Guide)
