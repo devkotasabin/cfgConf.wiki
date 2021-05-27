@@ -321,7 +321,7 @@ We use the term **boundary nodes** to refer to the nodes which are just outside 
 ```
 {
 	"data": {
-		"graphFile":"singlefile.out.dot",
+		"graphFile":"singlefile.dot",
 		"structureFile":"singlefile.structures.json"
 	},
 
