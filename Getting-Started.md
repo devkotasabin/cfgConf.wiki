@@ -1,5 +1,17 @@
 Welcome to the getting started guide for CFGConf.
 
+## Prerequisites
+Before using _**CFGConf**_, you need to install [graphviz](https://graphviz.org/) which is an open-source graph visualization software. We use Graphviz to generate the drawings of the graph. To check if Graphviz is installed, run the following command
+`dot -V` in the terminal. You should see the version of Graphviz if it is installed.
+
+To install in macOS using [Homebrew](https://brew.sh/), run the following command
+
+```
+brew install graphviz
+```
+
+For installation in other OS, refer [here](https://graphviz.org/download/).
+
 ## Starting the webserver
 
 To run python SimpleHTTPServer, 
