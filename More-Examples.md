@@ -8,7 +8,7 @@ This page contains more examples for different usage scenarios for CFGConf. You 
 ```
 {
 	"data": {
-		"graphFile":"singlefile.json",
+		"graphFile":"singlefile.graph.json",
 		"structureFile":"singlefile.structures.json"
 	}
 }
