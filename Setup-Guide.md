@@ -76,7 +76,9 @@ The `init.json` file should look like this.
 
 You should get the following drawing in your browser:
 
-<img src="imgs/hello_world.png" alt="result" height="200" align="middle"/>
+<p align="middle">
+  <img src="imgs/hello_world.png" alt="result" height="200" align="middle"/>
+</p>
 
 If you don't get the above drawing, refer to the [troubleshooting section](#troubleshooting) below.
 
