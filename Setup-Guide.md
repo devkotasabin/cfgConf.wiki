@@ -64,7 +64,7 @@ open the following address in your browser `http://localhost:8000/index.html` to
 ```
 This will be the **_CFGConf JSON file_** used to create the drawing of CFG.
 
-3. Edit the `init.json` file to point it to the hello world JSON.
+3. Edit the `init.json` file to point to the hello world JSON.
 
 The `PathPrefix` field contains the path of the directory containing the **CFGConf JSON file** followed by a trailing `/`.
 
