@@ -8,7 +8,7 @@ This guide introduces common ways CFGConf can be used. To learn how to run these
 - [3. Loading data from dot file and structure file](#3-loading-data-from-dot-file-and-structure-file)
 - [4. Setting common rendering options](#4-setting-common-rendering-options)
 - [5. Filtering large graphs](#5-filtering-large-graphs)
-- [6. Collapsing functions](#6-collapsing-functions)
+- [6. Collapsing and Duplicating functions](#6-collapsing-and-duplicating-functions)
 
 In this quickstart tutorial, we start with a minimal example and progressively showcase more features of CFGConf.
 
@@ -323,11 +323,12 @@ The resulting visualization for the above is shown below. Note this is the same 
   <img src="imgs/singlefile_filtered.png" alt="result" width="20%" align="middle"/>
 </p>
 
+<!-- omit in toc -->
 #### Boundary Nodes (ellipses)
 
 We use the term **boundary nodes** to refer to the nodes which are just outside the filtered graph, e.g., connected to the nodes in the filtered graph but not inside. These nodes are shown as small ellipses for context. Multiple boundary nodes attached to a filtered node are depicted as stacked ellipses.
 
-## 6. Collapsing functions
+## 6. Collapsing and Duplicating functions
 
 This example demonstrates the function collapsing feature. This feature heuristically alters the graph appearance, removing clutter induced by frequently called functions (e.g., utility functions) that may not be of interest to the analysis. They drawing is altered as follows:
 
@@ -380,6 +381,6 @@ Here is the result of the above specification.
 
 To inspect the figure, **right click** on the image and select **Open Image in New Tab**. Compared to the figure in the quick start example [setting common rendering options](Quickstart-Guide#4-setting-common-rendering-options), the functions `puts` and `printf` are collapsed. 
 
-The collapsed nodes are drawn with dotted boundaries. The label for the node is the id of the function that is collapsed. Hovering over the collapsed node in the web app will result in the number of nodes belonging to this function being displayed.
+**The collapsed nodes are drawn with dotted boundaries**. The label of the nodes are set to the id of the collapsed function.
 
  
