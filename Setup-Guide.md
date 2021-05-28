@@ -14,7 +14,7 @@ For installation in other OS, refer [here](https://graphviz.org/download/).
 
 Download CFGConf by cloning the repo
 ```
-git clone https://github.com/devkotasabin/cfgConf
+git clone https://github.com/devkotasabin/cfgConf.git
 ```
 
 ## Starting the webserver
