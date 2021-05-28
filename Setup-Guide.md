@@ -110,10 +110,6 @@ sudo chmod -R +rx ./
 ```
 You might be prompted for your user account password when running the command.
 
-***
-
-## Next Step: Visit the [Quickstart Guide](Quickstart-Guide) to get up and running with CFGConf
-
 ## [Optional] Validate your CFGConf JSON files with schema validator
 
 Use the Schema file [cfg_gd.schema.json](schemas/cfg_gd.schema.json) to validate your JSON file.
@@ -121,4 +117,6 @@ Use the Schema file [cfg_gd.schema.json](schemas/cfg_gd.schema.json) to validate
 Visit https://jsonschema.dev/ 
 
 Copy the contents of the schema file to the left panel and the contents of your _CFGConf JSON file_ to the right panel. The web app will tell you whether the JSON file is valid and whether it conforms to the schema.
+
+## Next Step: Visit the [Quickstart Guide](Quickstart-Guide) to get up and running with CFGConf
 
