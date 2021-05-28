@@ -84,7 +84,9 @@ This example contains only the required attributes inside the `nodes`, `edges`, 
 
 Here is the resulting visualization.
 
-<img src="imgs/nestedwhile.png" alt="result" width="30%" align="middle"/>
+<p align="middle">
+  <img src="imgs/nestedwhile.png" alt="result" width="30%" align="middle"/>
+</p>
 
 The [`nodes`](Reference-Guide#nodes-array) key contains an array of nodes. Each node is described as an object and has the property `id`. The graph in the above example has seven nodes "A", "B", "C", "D", "E", "F", "G".
 
