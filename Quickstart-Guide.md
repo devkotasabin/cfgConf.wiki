@@ -324,6 +324,15 @@ We use the term **boundary nodes** to refer to the nodes which are just outside 
 
 ## 6. Collapsing functions
 
+This example demonstrates the function collapsing feature. This feature heuristically alters the graph appearance, removing clutter induced by frequently called functions (e.g., utility functions) that may not be of interest to the analysis. They drawing is altered as follows:
+
+- Groups of nodes belonging to identified functions are collapsed into a single node.
+- Collapsed nodes are duplicated to remove tangles of edges.
+- Collapsed nodes are drawn in a de-emphasized style.
+
+The `collapsingRules` key turns this feature on and allows adjusting the heuristics for collapsing functions.
+
+
 ```
 {
 	"data": {
@@ -350,23 +359,22 @@ We use the term **boundary nodes** to refer to the nodes which are just outside 
 
 ```
 
-This example demonstrates the function collapsing feature.
+Collapsing rules apply to the portion of the graph to be drawn, i.e., the subgraph determined by the filtering rules. Functions in this subgraph containing loops will not be collapsed.
 
-The `collapsingRules` key contains the rules/conditions for collapsing the functions. The rules describe which functions to collapse.  When all the conditions for collapsing the function are met, the function is collapsed. **Note: Functions containing loops are never collapsed**. When a function is collapsed, the function boundary and the nodes inside the function are removed and the function is replaced with a single node representing the whole function. This function node is duplicated throughout the graph i.e. whenever there is an edge between the nodes in the collapsed function and an outside node, an edge is drawn from a duplicated version of the function node to the outside node. The feature for collapsing functions is aimed to reduce clutter in the graph drawing. Generally, the collapsing is aimed at functions that do not play a part in the main logic of the program but are library/utility functions.
+The following options determine which functions to collapse:
 
-The `isCollapsingEnabled` key determines if function collapsing is enabled. Default value is false.
-The `minIncomingEdges` key determines the minimum number of incoming edges to the function for the function to be eligible for collapsing. The `minOutgoingEdges` key determines the minimum number of outgoing edges from the function for the function to be eligible for collapsing.
+- `minIncomingEdges` - functions with at least this many incoming (call) edges will be collapsed.
+- `minOutgoingEdges` - functions with at least this many outgoing (return) edges will be collapsed.
+- `maxCollapseSize` - functions of this size will _not_ be collapsed. This can be specified as a number of nodes or a percentage of the drawn subgraph by appending a `p`, e.g. a value of "5p" equals 5 percent of nodes in the visible graph.
+- `alwaysCollapseList` - functions that should always be collapsed regardless of the other rules
+- `neverCollapseList` - functions that should never be collapsed regardless of the other rules
 
-The `maxCollapseSize` key determines the maximum size of the function in the visible graph for the function to be eligible for collapsing. It can be specified as a number or percentage of the nodes in the visible graph. Append p at the end of the value to specify percentage. e.g. a value of "5p" equals 5 percent of nodes in the visible graph.
-
-The `alwaysCollapseList` key provides a list of function ids that should always be collapsed. Generally, the rules provided above are used to collapse the functions. However, this option provides a manual override in case a function always needs to be collapsed.
-
-The `neverCollapseList` key provides a list of function ids that should never be collapsed. Generally, the rules specified above are used to collapse the functions. However, this option provides a manual override in case a function should never be collapsed.
-
-Here is the visualization result.
+Here is the result of the above specification.
 
 ![Here is the result](imgs/singlefile_unfiltered_collapsed_fns.png)
 
-To inspect the figure, **right click** on the image and select **Open Image in New Tab**. Compared to the figure in the quick start example [setting common rendering options](Quickstart-Guide#4-setting-common-rendering-options), the functions `puts` and `printf` are collapsed. The collapsed nodes are drawn with dotted boundaries. The label for the node is the id of the function that is collapsed. On hovering over the collapsed node in the web app, the number of nodes belonging to this function in the visible graph is displayed.
+To inspect the figure, **right click** on the image and select **Open Image in New Tab**. Compared to the figure in the quick start example [setting common rendering options](Quickstart-Guide#4-setting-common-rendering-options), the functions `puts` and `printf` are collapsed. 
+
+The collapsed nodes are drawn with dotted boundaries. The label for the node is the id of the function that is collapsed. Hovering over the collapsed node in the web app will result in the number of nodes belonging to this function being displayed.
 
  
