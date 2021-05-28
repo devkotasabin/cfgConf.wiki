@@ -1,4 +1,4 @@
-Welcome to the getting started guide for CFGConf.
+Welcome to the setup guide for CFGConf.
 
 ## Prerequisites
 Before using _**CFGConf**_, you need to install [graphviz](https://graphviz.org/) which is an open-source graph visualization software. We use Graphviz to generate the drawings of the graph. To check if Graphviz is installed, run the following command
