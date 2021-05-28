@@ -110,6 +110,10 @@ sudo chmod -R +rx ./
 ```
 You might be prompted for your user account password when running the command.
 
+***
+
+If no drawing is produced for a while, check the `init.json` file and make sure the `PathPrefix` and `JSONFileName` point to the right file.
+
 ## [Optional] Validate your CFGConf JSON files with schema validator
 
 Use the Schema file [cfg_gd.schema.json](schemas/cfg_gd.schema.json) to validate your JSON file.
