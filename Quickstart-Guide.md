@@ -167,8 +167,9 @@ As with the [previous example](#1-minimal-example-containing-only-graph-data), w
 
 Here is the resulting drawing.
 
-<img src="imgs/nestedif.png" alt="result" width="20%" align="middle"/>
-
+<p align="middle">
+  <img src="imgs/nestedif.png" alt="result" width="20%" align="middle"/>
+</p>
 
 ## 3. Loading data from dot file and structure file
 
@@ -318,7 +319,9 @@ The `minNodes` and `maxNodes` keys can further tweak the size of the filtered gr
 
 The resulting visualization for the above is shown below. Note this is the same graph as in the previous [rendering options example](#4-setting-common-rendering-options), but filtered around node **"B44"**, which is thus highlighted with a teal border.
 
-<img src="imgs/singlefile_filtered.png" alt="result" width="20%" align="middle"/>
+<p align="middle">
+  <img src="imgs/singlefile_filtered.png" alt="result" width="20%" align="middle"/>
+</p>
 
 #### Boundary Nodes (ellipses)
 
