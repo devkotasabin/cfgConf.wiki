@@ -1,5 +1,5 @@
 * [**Home**](../wiki)
-  * [**Getting Started**](Getting-Started) 
+  * [**Setup Guide**](Setup-Guide) 
   * [**Quickstart Guide**](Quickstart-Guide)
   * [**More Examples**](More-Examples)
   * [**Reference Guide**](Reference-Guide)
