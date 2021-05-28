@@ -91,6 +91,10 @@ If you don't get the above drawing, refer to the [troubleshooting section](#trou
 
 ## Troubleshooting
 
+If no drawing is produced for a while, check the `init.json` file and make sure the `PathPrefix` and `JSONFileName` point to the right file.
+
+***
+
 If the drawing does not change from the previous drawing after you change the `init.json` to point to a new JSON file,
 perform a **hard refresh**. Generally, browsers cache files to speed up the loading of the webpage and update the cache when files are modified. However, sometimes the cached files are not updated. In that case, you can perform a hard refresh to reset the browser cache. 
 
@@ -111,8 +115,6 @@ sudo chmod -R +rx ./
 You might be prompted for your user account password when running the command.
 
 ***
-
-If no drawing is produced for a while, check the `init.json` file and make sure the `PathPrefix` and `JSONFileName` point to the right file.
 
 ## [Optional] Validate your CFGConf JSON files with schema validator
 
