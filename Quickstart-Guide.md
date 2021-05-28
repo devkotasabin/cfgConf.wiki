@@ -1,6 +1,6 @@
 Welcome to the quick start guide for **CFGConf** to get you up and running. **CFGConf** is a JSON-based language for describing graph drawing requirements for Control Flow Graphs (CFGs). Based on the specified JSON, CFGConf produces graph visualization that matches your mental model and suited to the task at hand. 
 
-This guide introduces common ways CFGConf can be used. To learn how to run these files, refer to the [getting started guide](Getting-Started). For more details on the JSON language, refer to the [reference guide](Reference-Guide).
+This guide introduces common ways CFGConf can be used. To learn how to run these files, refer to the [getting started guide](Setup-Guide). For more details on the JSON language, refer to the [reference guide](Reference-Guide).
 
 **Table of Contents**
 - [1. Minimal example containing only graph data](#1-minimal-example-containing-only-graph-data)
