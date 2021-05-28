@@ -41,7 +41,7 @@ python -m SimpleHTTPServer 8000
 Once you get the message `Serving HTTP on 0.0.0.0 port 8000 (http://0.0.0.0:8000/) ...` in the terminal,
 open the following address in your browser `http://localhost:8000/index.html` to access the web app.
 
-**NOTE:** The webserver needs to be running to access the web app. When you are done with the web app, you can press `Ctrl + C` on the terminal to **stop the webserver**.
+**NOTE:** The webserver needs to be running to access the web app. When you are done with the web app, you can press `Ctrl-C` on the terminal to **stop the webserver**.
 
 ## Running the hello world example
 
