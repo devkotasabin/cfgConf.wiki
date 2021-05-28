@@ -12,6 +12,8 @@ brew install graphviz
 
 To install graphviz in other OS, refer [here](https://graphviz.org/download/).
 
+***
+
 Next, download **CFGConf** by cloning the repo
 ```
 git clone https://github.com/devkotasabin/cfgConf.git
